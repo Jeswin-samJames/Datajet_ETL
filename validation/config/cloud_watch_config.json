@@ -1,0 +1,6 @@
+{
+  "namespace": "MyCustom6/ValidationPipeline",
+  "single_metric_name": "ValidationMetric",
+  "bucket_name":"l1-pro-input-data-bucket",
+  "file_key":"validation/validation_result.json"
+}

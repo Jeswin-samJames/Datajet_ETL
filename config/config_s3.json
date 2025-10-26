@@ -1,0 +1,3 @@
+{
+    "rcv_path":"s3://l0-pro-input-data-bucket/sink/config/l0_config/l0_config.json"
+}

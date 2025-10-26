@@ -1,0 +1,58 @@
+{
+    "B1_OW_DCS_CM_FILE_HEADER_TXN": {
+      "schema":"APP",
+      "table_name": "B1_OW_DCS_CM_FILE_HEADER_TXN",
+      "file_name":"dcs_cm_file_header_tbl",
+      "data_path": "data",
+      "type": ["check_file_exists"]
+    },
+    "B1_OW_DCS_CM_HIST_HISTORY_TXN": {
+      "schema":"APP",
+      "table_name": "B1_OW_DCS_CM_HIST_HISTORY_TXN",
+      "file_name":"dcs_cm_hist_history_tbl",
+      "data_path": "data",
+      "type": ["check_file_exists"]
+    },
+    "B1_OW_DCS_CM_SEAT_SEATMAP_TXN": {
+      "schema":"APP",
+      "table_name": "B1_OW_DCS_CM_SEAT_SEATMAP_TXN",
+      "file_name":"dcs_cm_seat_seatmap_tbl",
+      "data_path": "data",
+      "type": ["check_file_exists"]
+    },
+    "B1_PW_DCS_CM_PAX_TXN": {
+      "schema":"APP",
+      "table_name": "B1_PW_DCS_CM_PAX_TXN",
+      "file_name":"dcs_cm_pax_tbl",
+      "data_path": "data",
+      "type": ["check_file_exists"]
+    },
+    "B1_PW_DCS_CM_PAX_ITINERARY_TXN": {
+      "schema":"APP",
+      "table_name": "B1_PW_DCS_CM_PAX_ITINERARY_TXN",
+      "file_name":"dcs_cm_pax_itinerary_tbl",
+      "data_path": "data",
+      "type": ["check_file_exists"]
+    },
+    "B1_OW_DCS_CM_BAG_FLIGHT_TXN": {
+      "schema":"APP",
+      "table_name": "B1_OW_DCS_CM_BAG_FLIGHT_TXN",
+      "file_name":"dcs_cm_bag_flight_tbl",
+      "data_path": "data",
+      "type": ["check_file_exists"]
+    },
+    "B1_OW_DCS_CM_BAG_BAGGAGE_TXN": {
+      "schema":"APP",
+      "table_name": "B1_OW_DCS_CM_BAG_BAGGAGE_TXN",
+      "file_name":"dcs_cm_bag_baggage_tbl",
+      "data_path": "data",
+      "type": ["check_file_exists"]
+    },
+    "B1_OW_DCS_CM_HIST_HISTORY_DETAILS_TXN": {
+      "schema":"APP",
+      "table_name": "B1_OW_DCS_CM_HIST_HISTORY_DETAILS_TXN",
+      "file_name":"dcs_cm_hist_history_details_tbl",
+      "data_path": "data",
+      "type": ["check_file_exists", "files_count"]
+    }
+  }

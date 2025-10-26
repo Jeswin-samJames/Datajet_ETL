@@ -1,0 +1,101 @@
+{
+  "common_config": {
+    "output_data_path": "s3a://l0-pro-input-data-bucket/iflight/",
+    "open_tbl_format": "s3_table",
+    "job_id":"001",
+    "job_name":"COMMON PROCESS",
+    "schema":"APP"
+  },
+  "file_config":{
+    "dcs_cm_file_header_tbl": {
+      "target_table_name": "B1_OW_DCS_CM_FILE_HEADER_TXN", 
+      "target_namespace": "EX_APP",
+      "input_data_path":"s3a://aws-rcv-data-bucket/data/APP/B1_OW_DCS_CM_FILE_HEADER_TXN//YYYY/MM/DD/",
+      "header": "false",
+      "header_path": "s3a://l0-pro-input-data-bucket/scripts/configs/APP_B1_OW_DCS_CM_FILE_HEADER_TXN.csv",
+      "type": "tsv",
+      "process": false
+    },
+    "dcs_cm_hist_history_tbl": {
+      "target_table_name": "B1_OW_DCS_CM_HIST_HISTORY_TXN", 
+      "target_namespace": "EX_APP",
+      "input_data_path":"s3a://aws-rcv-data-bucket/data/APP/B1_OW_DCS_CM_HIST_HISTORY_TXN//YYYY/MM/DD/",
+      "header": "false",
+      "header_path": "s3a://l0-pro-input-data-bucket/scripts/configs/APP_B1_OW_DCS_CM_HIST_HISTORY_TXN.csv",
+      "type": "tsv",
+      "process": false
+    },
+    "dcs_cm_seat_seatmap_tbl": {
+      "target_table_name": "B1_OW_DCS_CM_SEAT_SEATMAP_TXN", 
+      "target_namespace": "EX_APP",
+      "input_data_path":"s3a://aws-rcv-data-bucket/data/APP/B1_OW_DCS_CM_SEAT_SEATMAP_TXN//YYYY/MM/DD/",
+      "header": "false",
+      "header_path": "s3a://l0-pro-input-data-bucket/scripts/configs/APP_B1_OW_DCS_CM_SEAT_SEATMAP_TXN.csv",
+      "type": "tsv",
+      "process": false
+    },
+    "dcs_cm_pax_tbl": {
+      "target_table_name": "B1_PW_DCS_CM_PAX_TXN", 
+      "target_namespace": "EX_APP",
+      "input_data_path":"s3a://aws-rcv-data-bucket/data/APP/B1_PW_DCS_CM_PAX_TXN//YYYY/MM/DD/",
+      "header": "false",
+      "header_path": "s3a://l0-pro-input-data-bucket/scripts/configs/APP_B1_PW_DCS_CM_PAX_TXN.csv",
+      "type": "tsv",
+      "process": false
+    },
+    "dcs_cm_pax_itinerary_tbl": {
+      "target_table_name": "B1_PW_DCS_CM_PAX_ITINERARY_TXN", 
+      "target_namespace": "EX_APP",
+      "input_data_path":"s3a://aws-rcv-data-bucket/data/APP/B1_PW_DCS_CM_PAX_ITINERARY_TXN//YYYY/MM/DD/",
+      "header": "false",
+      "header_path": "s3a://l0-pro-input-data-bucket/scripts/configs/APP_B1_PW_DCS_CM_PAX_ITINERARY_TXN.csv",
+      "type": "tsv",
+      "process": false
+    },
+    "dcs_cm_bag_flight_tbl": {
+      "target_table_name": "B1_OW_DCS_CM_BAG_FLIGHT_TXN", 
+      "target_namespace": "EX_APP",
+      "input_data_path":"s3a://aws-rcv-data-bucket/data/APP/B1_OW_DCS_CM_BAG_FLIGHT_TXN/YYYY/MM/DD/",
+      "header": "false",
+      "header_path": "s3a://l0-pro-input-data-bucket/scripts/configs/APP_B1_OW_DCS_CM_BAG_FLIGHT_TXN.csv",
+      "type": "tsv",
+      "process": false
+    },
+    "dcs_cm_bag_baggage_tbl": {
+      "target_table_name": "B1_OW_DCS_CM_BAG_BAGGAGE_TXN", 
+      "target_namespace": "EX_APP",
+      "input_data_path":"s3a://aws-rcv-data-bucket/data/APP/B1_OW_DCS_CM_BAG_BAGGAGE_TXN//YYYY/MM/DD/",
+      "header": "false",
+      "header_path": "s3a://l0-pro-input-data-bucket/scripts/configs/APP_B1_OW_DCS_CM_BAG_BAGGAGE_TXN.csv",
+      "type": "tsv",
+      "process": true
+    },
+    "dcs_cm_hist_history_details_tbl": {
+      "target_table_name": "B1_OW_DCS_CM_HIST_HISTORY_DETAILS_TXN", 
+      "target_namespace": "EX_APP",
+      "input_data_path":"s3a://aws-rcv-data-bucket/data/APP/B1_OW_DCS_CM_HIST_HISTORY_DETAILS_TXN//YYYY/MM/DD/",
+      "header": "false",
+      "header_path": "s3a://l0-pro-input-data-bucket/scripts/configs/APP_B1_OW_DCS_CM_HIST_HISTORY_DETAILS_TXN.csv",
+      "type": "tsv",
+      "process": false
+    },
+    "flight_leg_txn": {
+      "target_table_name": "FLIGHT_LEG_TXN",
+      "target_namespace": "DLK",
+      "input_data_path": "s3://aws-rcv-data-bucket/data/iflight/flight_leg_txn/YYYY/MM/DD/",
+      "header": "true",
+      "header_path": "",
+      "type": "xlsx",
+      "process": true
+    },
+    "flight_leg_details": {
+      "target_table_name": "FLIGHT_LEG_DETAILS_TXN",
+      "target_namespace": "DLK",
+      "input_data_path": "s3://aws-rcv-data-bucket/data/iflight/flight_leg_details/YYYY/MM/DD/",
+      "header": "true",
+      "header_path": "",
+      "type": "xlsx",
+      "process": true
+    }
+  }
+}

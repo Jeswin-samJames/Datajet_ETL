@@ -1,0 +1,26 @@
+{
+    "B1_OW_DCS_CM_BAG_FLIGHT_TXN":{
+      "validation":["not_null"],
+      "not_null": [
+        "EXTRACT_DATE",
+        "SEQID_DCSCM_FEED",
+        "UNIQUE_BAGGAGE_ID",
+        "MARKET_CARRIER_CODE",
+        "FLIGHT_NUMBER",
+        "FLIGHT_LEG_DEP_DATE",
+        "DEP_AIRPORT_CODE"
+      ],
+      "data_length": {
+        "EXTRACT_DATE": 8,
+        "SEQID_DCSCM_FEED": 8
+      },
+      "custom_check":
+      {
+        "DEP_AIRPORT_CODE": 
+        {
+          "type": "allowed_values",
+        "values": ["HND", "NRT"]
+        }
+      }
+    }
+}

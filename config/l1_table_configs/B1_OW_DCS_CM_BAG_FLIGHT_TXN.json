@@ -1,0 +1,23 @@
+{
+  "common_config": {
+    "open_tbl_format": "s3_table"
+  },
+  "table_config": {
+    "job_id":"003",
+    "job_run_schema":"APP",
+    "input_data_path": "s3://l0-pro-input-data-bucket/tables",
+    "source_table_name": "B1_OW_DCS_CM_BAG_FLIGHT_TXN",
+    "source_namespace": "EX_APP",
+    "output_data_path": "s3://l1-pro-input-data-bucket/tables",
+    "target_table_name": "B1_OW_DCS_CM_BAG_FLIGHT_TXN", 
+    "target_namespace": "APP",
+    "partition_col": "EXTRACT_DATE",
+    "steps": {
+        "technical_validation": "{bucket}/{validation_file_path}",
+        "business_validation": "",
+        "transformation_info": ""
+    },
+    "validation":true,
+    "process": true
+  }
+}

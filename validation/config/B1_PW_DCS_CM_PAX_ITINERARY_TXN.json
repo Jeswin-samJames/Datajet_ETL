@@ -1,0 +1,15 @@
+{
+  "B1_PW_DCS_CM_PAX_ITINERARY_TXN":{
+    "validation":["not_null"],
+    "not_null": [
+      "EXTRACT_DATE",
+      "SEQID_DCSCM_FEED",
+      "UNIQUE_CUSTOMER_ID",
+      "DISTRIBUTION_ID"
+    ],
+    "data_length": {
+        "EXTRACT_DATE": 8,
+        "SEQID_DCSCM_FEED": 8
+      }
+  }
+}

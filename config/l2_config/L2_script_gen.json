@@ -1,0 +1,6 @@
+{
+    "input_key": "mapping/mapping/mapping_file.xlsx",
+    "bucket_name": "aws-rcv-data-bucket",
+    "output_key":"mapping/sql/dcsdepd_txn.sql",
+    "sheet_name":"dcsdepd_txn"
+}

@@ -1,0 +1,16 @@
+{
+  "table_config": {
+    "input_tables": [
+      {"namespace": "ex_dlk", "table_name": "flight_leg_details_txn"},
+      {"namespace": "ex_dlk", "table_name": "flight_leg_change_reason_txn"},
+      {"namespace": "ex_dlk", "table_name": "flight_leg_txn"}
+    ],
+    "output_data_path": "s3://l2-output-data-bucket/tables/",
+    "target_namespace": "app",
+    "target_table_name": "joined_output",
+    "partition_col": "EXTRACT_DATE",
+    "sql_file_path": "s3://l2-output-data-bucket/gen_sql/join_query.sql",
+    "process": true
+  }
+}
+

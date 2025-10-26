@@ -1,0 +1,10 @@
+{
+    "schema": "APP",
+    "job_id": "001",
+    "job_name": "COMMON PROCESS",
+    "job_run_table": "JOB_RUN_META",
+    "job_status_table": "JOB_STATUS", 
+    "storage_type": "iceberg",
+    "partition": "JOB_ID",
+    "table_path": "s3://l1-pro-input-data-bucket/tables"
+}

@@ -1,0 +1,17 @@
+{
+    "B1_OW_DCS_CM_HIST_HISTORY_DETAILS_TXN":{
+      "validation":["not_null"],
+      "not_null": [
+        "EXTRACT_DATE",
+        "SEQID_DCSCM_FEED",
+        "CHDWRR_SEQ",
+        "RETRIEVED_ITEM_SEQ",
+        "CRITERIA_SET_TYPE",
+        "CRITERIA_FIELD_KEY"
+      ],
+      "data_length": {
+        "EXTRACT_DATE": 8,
+        "SEQID_DCSCM_FEED": 8
+      }
+    }
+}

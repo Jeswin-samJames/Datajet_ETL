@@ -1,0 +1,23 @@
+{
+    "B1_OW_DCS_CM_BAG_BAGGAGE_TXN":{
+      "validation":["not_null"],
+      "not_null": [
+        "EXTRACT_DATE",
+        "SEQID_DCSCM_FEED",
+        "UNIQUE_BAGGAGE_ID"
+      ],
+      "data_length": {
+        "EXTRACT_DATE": 10,
+        "SEQID_DCSCM_FEED": 4
+      },
+      "custom_check":
+      {
+        "CARRIER_CODE": 
+        {
+        "type": "allowed_values",
+        "values": ["NH", "JL"]
+        }
+      }
+  }
+}
+

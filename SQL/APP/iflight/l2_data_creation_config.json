@@ -1,0 +1,26 @@
+{
+    "iflight": {
+        "input_tables": [
+            "glue_cat.app.b1_ow_dcs_cm_file_header_txn",
+			"glue_cat.app.b1_ow_dcs_cm_seat_seatmap_txn",
+            "glue_cat.app.b2_ow_dcsdepd_txn"
+		],
+        "input_tables_new": [
+            "B1_OW_DCS_CM_FILE_HEADER_TXN",
+			"B1_OW_DCS_CM_SEAT_SEATMAP_TXN",
+            "B2_OW_DCSDEPD_TXN"
+		],
+        "date_table": "glue_cat.app.b2_ow_datainfo_txn",
+        "target_table": "consolidated_flight_tbl",
+        "partition": "DEP",
+        "storage_type":"s3",
+        "bucket": "l1-pro-input-data-bucket",
+        "input_output_prefix": "tables/APP/",
+        "output_bucket": "l2-output-data-bucket",
+        "schema_name":"APP",
+        "log_path": "log/dwh/APP/",
+        "sql_folder": "sql/APP/iflight", 
+        "output_worktable_path": "s3://l2-output-data-bucket/tables/APP/worktables/"
+    }
+
+}

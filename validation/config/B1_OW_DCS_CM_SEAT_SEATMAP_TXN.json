@@ -1,0 +1,15 @@
+{
+  "B1_OW_DCS_CM_SEAT_SEATMAP_TXN":{
+    "validation":["not_null"],
+    "not_null": [
+      "EXTRACT_DATE",
+      "SEQID_DCSCM_FEED",
+      "SEATMAP_INFORMATION_SEQ",
+      "DEP_AIRPORT_CODE"
+    ],
+    "data_length": {
+      "EXTRACT_DATE": 8,
+      "SEQID_DCSCM_FEED": 8
+    }
+  }
+}

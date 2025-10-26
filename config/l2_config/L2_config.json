@@ -1,0 +1,6 @@
+{
+    "file_key": "mapping/sql/cargo_tracking.sql",
+    "bucket_name": "aws-rcv-data-bucket",
+    "target_table":"cargo_tracking_tgt",
+    "partition":"CARGO_ID"
+}

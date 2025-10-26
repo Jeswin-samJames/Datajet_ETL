@@ -1,0 +1,13 @@
+{
+  "B1_OW_DCS_CM_FILE_HEADER_TXN":{
+    "validation":["not_null"],
+    "not_null": [
+      "EXTRACT_DATE",
+      "SEQID_DCSCM_FEED"
+    ],
+    "data_length": {
+        "EXTRACT_DATE": 8,
+        "SEQID_DCSCM_FEED": 8
+      }
+    }
+}
